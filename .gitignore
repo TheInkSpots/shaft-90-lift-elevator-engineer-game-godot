@@ -1,0 +1,15 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# AI agent & skill files
+.agents/
+.claude/
+godot-master
+skills-lock.json
+
+# AI agent & skill files
+.agents/
+.claude/
+godot-master
+skills-lock.json
