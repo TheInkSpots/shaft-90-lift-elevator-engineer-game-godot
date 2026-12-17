@@ -15,10 +15,6 @@ run/main_scene="res://features/main/app_root.tscn"
 config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="res://icon.svg"
 
-[audio]
-
-buses/default_bus_layout="res://default_bus_layout.tres"
-
 [autoload]
 
 GlobalEventBus="*res://common/global_event_bus.gd"
